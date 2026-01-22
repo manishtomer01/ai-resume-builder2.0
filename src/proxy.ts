@@ -5,9 +5,9 @@ const isPublicRoute = createRouteMatcher([
   "/sign-in(.*)",
   "/sign-up(.*)",
   "/api/stripe-webhook",
-  "/upload-resume",
+  // "/upload-resume",
   // "/resumes(.*)",
-  "/.well-known(.*)", 
+  "/.well-known(.*)",
 ]);
 
 export default clerkMiddleware(async (auth, request) => {
